@@ -1,6 +1,10 @@
 #import <Foundation/Foundation.h>
 #import "include/AOSKit.h"
 
+#if __MAC_OS_X_VERSION_MAX_ALLOWED >= 270000
+#error "This code cannot be used on macOS 27 or higher."
+#endif
+
 NS_ASSUME_NONNULL_BEGIN
 
 @implementation AOSKit
